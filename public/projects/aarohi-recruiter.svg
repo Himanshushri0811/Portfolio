@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5f3ff" />
+      <stop offset="55%" stop-color="#ede9fe" />
+      <stop offset="100%" stop-color="#ddd6fe" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.82" cy="0.18" r="0.55">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="violetBtn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#5b21b6" />
+    </linearGradient>
+    <linearGradient id="chartArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.01" />
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#4c1d95" flood-opacity="0.14" />
+    </filter>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#4c1d95" flood-opacity="0.08" />
+    </filter>
+  </defs>
+
+  <!-- Studio Backdrop -->
+  <rect width="1600" height="900" fill="url(#bgGrad)" />
+  <rect width="1600" height="900" fill="url(#glow1)" />
+
+  <!-- Subtle architectural grid -->
+  <g stroke="#7c3aed" stroke-opacity="0.06" stroke-width="1">
+    <line x1="200" y1="0" x2="200" y2="900" />
+    <line x1="600" y1="0" x2="600" y2="900" />
+    <line x1="1000" y1="0" x2="1000" y2="900" />
+    <line x1="1400" y1="0" x2="1400" y2="900" />
+    <line x1="0" y1="225" x2="1600" y2="225" />
+    <line x1="0" y1="675" x2="1600" y2="675" />
+  </g>
+
+  <!-- Main App Window -->
+  <g filter="url(#cardShadow)">
+    <rect x="130" y="95" width="1340" height="710" rx="28" fill="#ffffff" stroke="#e9d5ff" stroke-width="2" />
+  </g>
+
+  <!-- Left Navigation Sidebar -->
+  <rect x="130" y="95" width="240" height="710" rx="28" fill="#faf8ff" />
+  <rect x="342" y="95" width="28" height="710" fill="#faf8ff" />
+  <line x1="370" y1="95" x2="370" y2="805" stroke="#ede9fe" stroke-width="2" />
+
+  <!-- Brand Header in Sidebar -->
+  <rect x="164" y="138" width="40" height="40" rx="12" fill="url(#violetBtn)" />
+  <path d="M177 166 L184 148 L191 166 M179.5 160 H188.5" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="218" y="156" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e1b4b">Aarohi</text>
+  <text x="218" y="175" font-family="JetBrains Mono, monospace" font-size="11" fill="#7c3aed">AI RECRUITER</text>
+
+  <!-- Sidebar Nav Items -->
+  <rect x="158" y="216" width="184" height="44" rx="12" fill="#ede9fe" />
+  <circle cx="182" cy="238" r="6" fill="#7c3aed" />
+  <text x="200" y="243" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600" fill="#4c1d95">Pipeline</text>
+
+  <circle cx="182" cy="292" r="5" fill="#c4b5fd" />
+  <text x="200" y="297" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#6b7280">Candidates</text>
+
+  <circle cx="182" cy="342" r="5" fill="#c4b5fd" />
+  <text x="200" y="347" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#6b7280">Resume AI</text>
+
+  <circle cx="182" cy="392" r="5" fill="#c4b5fd" />
+  <text x="200" y="397" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#6b7280">Interviews</text>
+
+  <circle cx="182" cy="442" r="5" fill="#c4b5fd" />
+  <text x="200" y="447" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#6b7280">Analytics</text>
+
+  <!-- Workflow Status Card in Sidebar -->
+  <rect x="158" y="646" width="184" height="122" rx="16" fill="#ffffff" stroke="#e9d5ff" stroke-width="1.5" />
+  <text x="176" y="676" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#7c3aed">AI SCREENING</text>
+  <rect x="176" y="694" width="148" height="8" rx="4" fill="#ede9fe" />
+  <rect x="176" y="694" width="112" height="8" rx="4" fill="#7c3aed" />
+  <text x="176" y="728" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#4b5563">Automated evaluation</text>
+  <text x="176" y="746" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#4b5563">&amp; interview scheduling</text>
+
+  <!-- Top Bar in Main Area -->
+  <text x="410" y="156" font-family="Space Grotesk, Inter, sans-serif" font-size="24" font-weight="700" fill="#1e1b4b">Recruitment Workspace</text>
+  <text x="410" y="180" font-family="Inter, sans-serif" font-size="13" fill="#6b7280">Candidate Evaluation &amp; Interview Operations</text>
+
+  <rect x="1256" y="136" width="174" height="42" rx="12" fill="url(#violetBtn)" />
+  <text x="1286" y="162" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#ffffff">+ New Role Flow</text>
+
+  <!-- Top Pipeline Columns -->
+  <g filter="url(#softShadow)">
+    <!-- Candidate Card 1 -->
+    <rect x="410" y="218" width="320" height="164" rx="18" fill="#ffffff" stroke="#ede9fe" stroke-width="1.5" />
+    <circle cx="448" cy="258" r="18" fill="#ede9fe" />
+    <circle cx="448" cy="254" r="6" fill="#7c3aed" />
+    <path d="M437 268 C439 262, 457 262, 459 268" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round" />
+    <rect x="480" y="244" width="136" height="12" rx="6" fill="#1e1b4b" fill-opacity="0.85" />
+    <rect x="480" y="264" width="94" height="9" rx="4.5" fill="#9ca3af" fill-opacity="0.6" />
+    <rect x="430" y="298" width="280" height="1" fill="#f3f4f6" />
+    <rect x="430" y="318" width="108" height="28" rx="8" fill="#f5f3ff" />
+    <text x="444" y="336" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#6d28d9">Resume Parsed</text>
+    <rect x="550" y="318" width="90" height="28" rx="8" fill="#ecfdf5" />
+    <text x="565" y="336" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#059669">Screened</text>
+
+    <!-- Candidate Card 2 -->
+    <rect x="755" y="218" width="320" height="164" rx="18" fill="#ffffff" stroke="#ede9fe" stroke-width="1.5" />
+    <circle cx="793" cy="258" r="18" fill="#ede9fe" />
+    <circle cx="793" cy="254" r="6" fill="#7c3aed" />
+    <path d="M782 268 C784 262, 802 262, 804 268" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round" />
+    <rect x="825" y="244" width="144" height="12" rx="6" fill="#1e1b4b" fill-opacity="0.85" />
+    <rect x="825" y="264" width="102" height="9" rx="4.5" fill="#9ca3af" fill-opacity="0.6" />
+    <rect x="775" y="298" width="280" height="1" fill="#f3f4f6" />
+    <rect x="775" y="318" width="118" height="28" rx="8" fill="#f5f3ff" />
+    <text x="789" y="336" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#6d28d9">AI Interview</text>
+    <rect x="905" y="318" width="96" height="28" rx="8" fill="#fef3c7" />
+    <text x="920" y="336" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#d97706">Shortlisted</text>
+
+    <!-- Candidate Card 3 -->
+    <rect x="1100" y="218" width="330" height="164" rx="18" fill="#ffffff" stroke="#ede9fe" stroke-width="1.5" />
+    <circle cx="1138" cy="258" r="18" fill="#ede9fe" />
+    <circle cx="1138" cy="254" r="6" fill="#7c3aed" />
+    <path d="M1127 268 C1129 262, 1147 262, 1149 268" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round" />
+    <rect x="1170" y="244" width="130" height="12" rx="6" fill="#1e1b4b" fill-opacity="0.85" />
+    <rect x="1170" y="264" width="88" height="9" rx="4.5" fill="#9ca3af" fill-opacity="0.6" />
+    <rect x="1120" y="298" width="290" height="1" fill="#f3f4f6" />
+    <rect x="1120" y="318" width="128" height="28" rx="8" fill="#ecfdf5" />
+    <text x="1134" y="336" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#059669">Panel Ready</text>
+  </g>
+
+  <!-- Bottom Analytics & Interview Workflow -->
+  <g filter="url(#softShadow)">
+    <!-- Left Chart Panel -->
+    <rect x="410" y="410" width="640" height="358" rx="20" fill="#ffffff" stroke="#ede9fe" stroke-width="1.5" />
+    <text x="442" y="452" font-family="Space Grotesk, Inter, sans-serif" font-size="17" font-weight="700" fill="#1e1b4b">Recruitment Velocity</text>
+    <text x="442" y="474" font-family="Inter, sans-serif" font-size="12" fill="#6b7280">Screening throughput &amp; evaluation consistency</text>
+
+    <!-- Grid lines inside chart -->
+    <line x1="442" y1="525" x2="1018" y2="525" stroke="#f3f4f6" stroke-width="1.5" />
+    <line x1="442" y1="585" x2="1018" y2="585" stroke="#f3f4f6" stroke-width="1.5" />
+    <line x1="442" y1="645" x2="1018" y2="645" stroke="#f3f4f6" stroke-width="1.5" />
+    <line x1="442" y1="705" x2="1018" y2="705" stroke="#e5e7eb" stroke-width="1.5" />
+
+    <!-- Smooth Area Chart -->
+    <path d="M442 680 C520 660, 560 610, 630 622 C700 634, 740 555, 815 548 C890 541, 945 505, 1018 492 L1018 705 L442 705 Z" fill="url(#chartArea)" />
+    <path d="M442 680 C520 660, 560 610, 630 622 C700 634, 740 555, 815 548 C890 541, 945 505, 1018 492" stroke="#7c3aed" stroke-width="3.5" stroke-linecap="round" />
+    <circle cx="815" cy="548" r="6" fill="#ffffff" stroke="#7c3aed" stroke-width="3.5" />
+    <circle cx="1018" cy="492" r="6" fill="#7c3aed" />
+
+    <!-- Right Interview Timeline Panel -->
+    <rect x="1076" y="410" width="354" height="358" rx="20" fill="#faf8ff" stroke="#ede9fe" stroke-width="1.5" />
+    <text x="1104" y="452" font-family="Space Grotesk, Inter, sans-serif" font-size="17" font-weight="700" fill="#1e1b4b">Interview Workflow</text>
+    <text x="1104" y="474" font-family="Inter, sans-serif" font-size="12" fill="#6b7280">Structured hiring stages</text>
+
+    <!-- Timeline line -->
+    <line x1="1122" y1="520" x2="1122" y2="710" stroke="#ddd6fe" stroke-width="2" />
+
+    <!-- Stage 1 -->
+    <circle cx="1122" cy="524" r="8" fill="#7c3aed" />
+    <rect x="1146" y="504" width="252" height="46" rx="12" fill="#ffffff" stroke="#ede9fe" stroke-width="1.5" />
+    <text x="1164" y="532" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1e1b4b">1. Resume Parsing &amp; Fit</text>
+
+    <!-- Stage 2 -->
+    <circle cx="1122" cy="596" r="8" fill="#8b5cf6" />
+    <rect x="1146" y="576" width="252" height="46" rx="12" fill="#ffffff" stroke="#ede9fe" stroke-width="1.5" />
+    <text x="1164" y="604" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1e1b4b">2. Conversational AI Screen</text>
+
+    <!-- Stage 3 -->
+    <circle cx="1122" cy="668" r="8" fill="#c4b5fd" />
+    <rect x="1146" y="648" width="252" height="46" rx="12" fill="#ffffff" stroke="#ede9fe" stroke-width="1.5" />
+    <text x="1164" y="676" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1e1b4b">3. Technical Panel Review</text>
+  </g>
+</svg>
