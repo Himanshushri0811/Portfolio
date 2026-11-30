@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-brand: #f59e0b;
+    --color-brand-light: #fbbf24;
+    --color-brand-dark: #d97706;
+  }
+
+  * {
+    @apply border-surface-light3 dark:border-surface-dark4;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface-light text-surface-dark5 dark:bg-surface-dark dark:text-surface-light4;
+    @apply font-body antialiased;
+    @apply transition-colors duration-300;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  ::selection {
+    @apply bg-brand-400 text-surface-dark;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-surface-light4 dark:bg-surface-dark4 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-brand-500;
+  }
+}
+
+@layer components {
+  .container-main {
+    @apply max-w-7xl mx-auto px-5 sm:px-8 lg:px-12;
+  }
+
+  .section-padding {
+    @apply py-24 md:py-32;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-brand-500 to-brand-300 bg-clip-text text-transparent;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-6 py-3 bg-brand-500 hover:bg-brand-400 text-surface-dark font-display font-semibold text-sm rounded-xl transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] shadow-lg shadow-brand-500/20;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 px-6 py-3 bg-transparent border border-surface-light3 dark:border-surface-dark4 hover:border-brand-500 text-surface-dark5 dark:text-surface-light4 hover:text-brand-500 font-display font-semibold text-sm rounded-xl transition-all duration-200 hover:scale-[1.02] active:scale-[0.98];
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 px-4 py-2 text-sm font-display font-medium text-surface-dark5 dark:text-surface-light5 hover:text-brand-500 dark:hover:text-brand-400 transition-colors duration-200;
+  }
+
+  .tag {
+    @apply inline-flex items-center px-3 py-1 text-2xs font-mono font-medium tracking-wider uppercase rounded-full border;
+    @apply bg-surface-light2 dark:bg-surface-dark3 border-surface-light3 dark:border-surface-dark4 text-surface-dark5 dark:text-surface-light5;
+  }
+
+  .tag-brand {
+    @apply inline-flex items-center px-3 py-1 text-2xs font-mono font-medium tracking-wider uppercase rounded-full;
+    @apply bg-brand-500/10 border border-brand-500/20 text-brand-600 dark:text-brand-400;
+  }
+
+  .section-label {
+    @apply text-2xs font-mono font-medium tracking-widest uppercase text-brand-500 dark:text-brand-400;
+  }
+
+  .card {
+    @apply bg-surface-light2 dark:bg-surface-dark2 border border-surface-light3 dark:border-surface-dark4 rounded-2xl overflow-hidden;
+  }
+
+  .card-hover {
+    @apply card transition-all duration-300 hover:border-brand-500/30 hover:shadow-xl hover:shadow-brand-500/5 dark:hover:shadow-brand-500/10;
+  }
+
+  /* Noise overlay */
+  .noise {
+    position: relative;
+  }
+  .noise::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  /* Section divider */
+  .divider {
+    @apply h-px bg-gradient-to-r from-transparent via-surface-light3 dark:via-surface-dark4 to-transparent;
+  }
+}
+
+@layer utilities {
+  .writing-vertical {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
