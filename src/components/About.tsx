@@ -59,8 +59,19 @@ export default function About() {
             </FadeInSection>
           </div>
 
-          {/* Right column — bio */}
+          {/* Right column — photo + bio */}
           <div className="lg:col-span-8">
+            {/* Photo */}
+            <FadeInSection delay={0.12}>
+              <motion.img
+                src={profile.photo}
+                alt="Himanshu Shrivastava – professional portrait"
+                className="rounded-xl border border-surface-light3 dark:border-surface-dark4 shadow-lg object-cover w-full max-w-[260px] aspect-square mb-8"
+                whileHover={{ scale: 1.02 }}
+                style={{ originX: 0.5, originY: 0.5 }}
+              />
+            </FadeInSection>
+            {/* Bio */}
             <FadeInSection delay={0.15}>
               <div className="space-y-5 mb-12">
                 {profile.bio.map((para, i) => (
